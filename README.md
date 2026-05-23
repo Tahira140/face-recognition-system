@@ -21,22 +21,22 @@ Detects faces and simultaneously classifies **Age**, **Gender**, and **Emotion**
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Details |
 |---------|---------|
-| 🎯 **Face Detection** | SSD ResNet-10 via OpenCV DNN — robust under varied lighting |
-| 👤 **Gender Classification** | Male / Female with confidence score |
-| 🎂 **Age Estimation** | 8 age-range buckets · padded crop for accuracy |
-| 😄 **Emotion Recognition** | 7 classes — Angry, Disgust, Fear, Happy, Sad, Surprise, Neutral |
-| ⚡ **Real-Time** | Optimised for ≥ 25 FPS on modern CPU hardware |
-| 📹 **Flexible Input** | Webcam stream · video file · headless/server mode |
-| 💾 **Output Recording** | Save annotated video to MP4 |
-| 🌐 **Dual Language** | Full C++17 and Python 3.9+ implementations |
+|  **Face Detection** | SSD ResNet-10 via OpenCV DNN — robust under varied lighting |
+|  **Gender Classification** | Male / Female with confidence score |
+|  **Age Estimation** | 8 age-range buckets · padded crop for accuracy |
+|  **Emotion Recognition** | 7 classes — Angry, Disgust, Fear, Happy, Sad, Surprise, Neutral |
+|  **Real-Time** | Optimised for ≥ 25 FPS on modern CPU hardware |
+|  **Flexible Input** | Webcam stream · video file · headless/server mode |
+|  **Output Recording** | Save annotated video to MP4 |
+|  **Dual Language** | Full C++17 and Python 3.9+ implementations |
 
 ---
 
-## 🎬 Demo
+##  Demo
 
 > *Add a short GIF or screenshot of your system running here.*
 >
@@ -49,14 +49,14 @@ Detects faces and simultaneously classifies **Age**, **Gender**, and **Emotion**
 │  ┌──────────────┐    ┌──────────────┐     │
 │  │ Female       │    │ Male         │     │
 │  │ Age: 25-32   │    │ Age: 38-43   │     │
-│  │ 😊 Happy     │    │ 😐 Neutral   │     │
+│  │  Happy     │      │  Neutral   │     │
 │  └──────────────┘    └──────────────┘     │
 └────────────────────────────────────────────┘
 ```
 
 ---
 
-## 🧠 Architecture
+##  Architecture
 
 ```
 ┌────────────┐    ┌──────────────────────────────────────────────────────┐
@@ -88,7 +88,7 @@ Detects faces and simultaneously classifies **Age**, **Gender**, and **Emotion**
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -134,7 +134,7 @@ make -j$(nproc)
 
 ---
 
-## ⚙️ CLI Options
+##  CLI Options
 
 Both the C++ and Python versions share the same interface:
 
@@ -162,7 +162,7 @@ python src/face_analysis.py --thresh 0.85
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 face-recognition-system/
@@ -189,7 +189,7 @@ face-recognition-system/
 
 ---
 
-## 📊 Results
+##  Results
 
 | Metric | Value |
 |--------|-------|
@@ -204,7 +204,7 @@ face-recognition-system/
 
 ---
 
-## 🛠️ Key Design Decisions
+##  Key Design Decisions
 
 - **Padded face crop** — Age/Gender models receive a 20 px padded region for better contextual accuracy.
 - **EMA FPS smoothing** — Exponential moving average gives a stable FPS counter without flicker.
@@ -214,7 +214,7 @@ face-recognition-system/
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - [ ] GPU acceleration (CUDA backend)
 - [ ] Face recognition / re-identification across frames
@@ -225,7 +225,7 @@ face-recognition-system/
 
 ---
 
-## 📄 License
+##  License
 
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
