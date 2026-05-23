@@ -1,0 +1,22 @@
+# Build
+cpp/build/
+*.o *.a *.so *.out
+
+# Models (large binary files)
+models/*.caffemodel
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Output videos
+*.mp4
+*.avi
+
+# IDE
+.vscode/
+.idea/
+*.swp
